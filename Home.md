@@ -1,3 +1,5 @@
 Welcome to the game.v1 wiki!
 
-(https://github.com/unicorn.png)
+![Mi unicornio](https://github.com/unicorn.png)
+
+![TRAILER JUEGO](https://www.youtube.com/watch?v=aW0DRWhdZyY)
